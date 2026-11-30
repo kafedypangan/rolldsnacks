@@ -1,0 +1,306 @@
+{
+  "_note": "All flavor and nutrition data. Layouts read from this file. Replace every PLACEHOLDER with lab results. Add or remove nutrition rows freely (indent: 1 = sub-row). Leave nutritionFootnote empty to hide it, e.g. later: \"*Based on PDRI 2015 for ...\". Do NOT change a slug: slugs are the #anchors behind the printed QR code (/nutrition-facts#pizza).",
+  "nutritionFootnote": "",
+  "flavors": [
+    {
+      "slug": "pizza",
+      "name": "Pizza",
+      "line": "Friday night, any day.",
+      "servingSize": "PLACEHOLDER",
+      "servingsPerPack": "PLACEHOLDER",
+      "nutrition": [
+        {
+          "label": "Energy",
+          "amount": "PLACEHOLDER",
+          "unit": "kcal",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        },
+        {
+          "label": "Protein",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        },
+        {
+          "label": "Total carbohydrate",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        },
+        {
+          "label": "Dietary fiber",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 1
+        },
+        {
+          "label": "Total sugars",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 1
+        },
+        {
+          "label": "Total fat",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        },
+        {
+          "label": "Sodium",
+          "amount": "PLACEHOLDER",
+          "unit": "mg",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        }
+      ],
+      "ingredients": "PLACEHOLDER",
+      "allergens": "PLACEHOLDER"
+    },
+    {
+      "slug": "taco",
+      "name": "Taco",
+      "line": "No shell to shatter.",
+      "servingSize": "PLACEHOLDER",
+      "servingsPerPack": "PLACEHOLDER",
+      "nutrition": [
+        {
+          "label": "Energy",
+          "amount": "PLACEHOLDER",
+          "unit": "kcal",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        },
+        {
+          "label": "Protein",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        },
+        {
+          "label": "Total carbohydrate",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        },
+        {
+          "label": "Dietary fiber",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 1
+        },
+        {
+          "label": "Total sugars",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 1
+        },
+        {
+          "label": "Total fat",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        },
+        {
+          "label": "Sodium",
+          "amount": "PLACEHOLDER",
+          "unit": "mg",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        }
+      ],
+      "ingredients": "PLACEHOLDER",
+      "allergens": "PLACEHOLDER"
+    },
+    {
+      "slug": "burger",
+      "name": "Burger",
+      "line": "Hold the bun.",
+      "servingSize": "PLACEHOLDER",
+      "servingsPerPack": "PLACEHOLDER",
+      "nutrition": [
+        {
+          "label": "Energy",
+          "amount": "PLACEHOLDER",
+          "unit": "kcal",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        },
+        {
+          "label": "Protein",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        },
+        {
+          "label": "Total carbohydrate",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        },
+        {
+          "label": "Dietary fiber",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 1
+        },
+        {
+          "label": "Total sugars",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 1
+        },
+        {
+          "label": "Total fat",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        },
+        {
+          "label": "Sodium",
+          "amount": "PLACEHOLDER",
+          "unit": "mg",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        }
+      ],
+      "ingredients": "PLACEHOLDER",
+      "allergens": "PLACEHOLDER"
+    },
+    {
+      "slug": "birria",
+      "name": "Birria",
+      "line": "Slow-cooked. Fast-eaten.",
+      "servingSize": "PLACEHOLDER",
+      "servingsPerPack": "PLACEHOLDER",
+      "nutrition": [
+        {
+          "label": "Energy",
+          "amount": "PLACEHOLDER",
+          "unit": "kcal",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        },
+        {
+          "label": "Protein",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        },
+        {
+          "label": "Total carbohydrate",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        },
+        {
+          "label": "Dietary fiber",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 1
+        },
+        {
+          "label": "Total sugars",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 1
+        },
+        {
+          "label": "Total fat",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        },
+        {
+          "label": "Sodium",
+          "amount": "PLACEHOLDER",
+          "unit": "mg",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        }
+      ],
+      "ingredients": "PLACEHOLDER",
+      "allergens": "PLACEHOLDER"
+    },
+    {
+      "slug": "sisig",
+      "name": "Sisig",
+      "line": "The hometown hero.",
+      "servingSize": "PLACEHOLDER",
+      "servingsPerPack": "PLACEHOLDER",
+      "nutrition": [
+        {
+          "label": "Energy",
+          "amount": "PLACEHOLDER",
+          "unit": "kcal",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        },
+        {
+          "label": "Protein",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        },
+        {
+          "label": "Total carbohydrate",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        },
+        {
+          "label": "Dietary fiber",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 1
+        },
+        {
+          "label": "Total sugars",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 1
+        },
+        {
+          "label": "Total fat",
+          "amount": "PLACEHOLDER",
+          "unit": "g",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        },
+        {
+          "label": "Sodium",
+          "amount": "PLACEHOLDER",
+          "unit": "mg",
+          "rei": "PLACEHOLDER",
+          "indent": 0
+        }
+      ],
+      "ingredients": "PLACEHOLDER",
+      "allergens": "PLACEHOLDER"
+    }
+  ]
+}

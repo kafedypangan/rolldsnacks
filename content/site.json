@@ -1,0 +1,45 @@
+{
+  "_note": "All site copy lives here. Placeholder text, to be replaced. ROLL’D in capitals for headlines and the logo; Roll’d in sentences.",
+  "meta": {
+    "siteName": "ROLL’D",
+    "title": "ROLL’D | Your fave food just got Roll’d.",
+    "description": "Pizza, taco, burger, birria and sisig in crisp handheld rolls. Coming soon.",
+    "nutritionTitle": "Nutrition facts | ROLL’D",
+    "nutritionDescription": "Nutrition facts, ingredients and allergens for every Roll’d flavor."
+  },
+  "logoAlt": "ROLL’D",
+  "home": {
+    "eyebrow": "Coming soon",
+    "headline": { "lead": "Your fave food just got", "punch": "Roll’d." },
+    "intro": "Pizza, taco, burger, birria and sisig in crisp handheld rolls. Hot in about 15 minutes.",
+    "photoAlt": "Three golden fried Roll’d rolls on a plate with a dip",
+    "flavorsHeading": "Five flavors. One hand.",
+    "followHeading": "Follow along",
+    "followNote": "First drop news lands here first."
+  },
+  "social": [
+    { "name": "Instagram", "handle": "@rolldsnacks.ph", "url": "https://www.instagram.com/rolldsnacks.ph/" },
+    { "name": "TikTok", "handle": "", "url": "" },
+    { "name": "Facebook", "handle": "", "url": "" }
+  ],
+  "nutrition": {
+    "heading": "Nutrition facts.",
+    "intro": "Pick a flavor. Everything we put in it is right here.",
+    "placeholderNotice": "Values below are placeholders until lab results are in.",
+    "switcherLabel": "Jump to a flavor",
+    "tableTitle": "Nutrition Facts",
+    "servingSize": "Serving size",
+    "servingsPerPack": "Servings per pack",
+    "amountPerServing": "Amount per serving",
+    "reiColumn": "%REI/RNI",
+    "nutrientColumn": "Nutrient",
+    "ingredients": "Ingredients",
+    "allergens": "Allergens",
+    "backToTop": "Back to top",
+    "homeLink": "Home"
+  },
+  "footer": {
+    "copyright": "© 2026 Roll’d. Made in the Philippines.",
+    "nutritionLink": "Nutrition facts"
+  }
+}

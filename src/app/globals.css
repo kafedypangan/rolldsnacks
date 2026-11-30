@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+@import "../../components/bundle.css";
+
+/*
+  Tailwind is mapped to the ROLL’D design-system tokens only.
+  Default palettes, spacing, sizes and radii are cleared so nothing off-system can be used.
+*/
+@theme {
+  --color-*: initial;
+  --spacing-*: initial;
+  --spacing: initial;
+  --text-*: initial;
+  --radius-*: initial;
+  --shadow-*: initial;
+  --font-*: initial;
+
+  /* bundle.css reads these two names too, so they are defined once here. */
+  --font-display: var(--font-anton), var(--font-display-fallback);
+  --font-sans: var(--font-dm-sans), var(--font-sans-fallback);
+}
+
+@theme inline {
+  --color-oxblood: var(--oxblood);
+  --color-red: var(--red);
+  --color-orange: var(--orange);
+  --color-cream: var(--cream);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-accent: var(--accent);
+  --color-block: var(--block);
+  --color-on-block: var(--on-block);
+  --color-on-orange: var(--on-orange);
+
+  --spacing-0: 0;
+  --spacing-8: var(--space-8);
+  --spacing-12: var(--space-12);
+  --spacing-16: var(--space-16);
+  --spacing-24: var(--space-24);
+  --spacing-32: var(--space-32);
+  --spacing-48: var(--space-48);
+  --spacing-64: var(--space-64);
+  --spacing-128: var(--space-128);
+
+  --text-subhead: var(--type-subhead-size);
+  --text-subhead--line-height: var(--type-subhead-line);
+  --text-body-large: var(--type-body-large-size);
+  --text-body-large--line-height: var(--type-body-large-line);
+  --text-body: var(--type-body-size);
+  --text-body--line-height: var(--type-body-line);
+  --text-caption: var(--type-caption-size);
+  --text-caption--line-height: var(--type-caption-line);
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--surface);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: var(--type-body-size);
+    line-height: var(--type-body-line);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  :focus-visible { outline: 4px solid var(--accent); outline-offset: 4px; }
+}
+
+/*
+  Headline sizes in tokens.json come from 1920 x 1080 layouts; the design system says to
+  scale them for other sizes. Each step scales down to the next step below it, never past it.
+*/
+.rd-headline { font-size: clamp(var(--type-headline-small-size), 10vw, var(--type-headline-size)); }
+.rd-headline--shout { font-size: clamp(var(--type-headline-size), 14vw, var(--type-headline-shout-size)); }
+.rd-headline--small { font-size: clamp(var(--type-subhead-size), 8vw, var(--type-headline-small-size)); }
+.rd-menu-line__name { font-size: clamp(var(--type-subhead-size), 8vw, var(--type-headline-small-size)); }
+
+/* Each page sets its theme on a wrapper; let the page ground match it on overscroll. */
+body:has(> [data-theme="cream"]) { background: var(--cream); }
