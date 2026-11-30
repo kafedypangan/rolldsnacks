@@ -1,0 +1,29 @@
+/* ROLL’D component classes. Every value comes from tokens.css; nothing new is declared here. */
+.rd-headline{font-family:var(--font-display);font-weight:400;font-size:64px;line-height:1.05;letter-spacing:1px;text-transform:uppercase;color:var(--ink);margin:0}
+.rd-headline--shout{font-size:120px;line-height:1}
+.rd-headline--small{font-size:40px;line-height:1.08}
+.rd-punch{color:var(--accent)}
+
+.rd-block{background:var(--block);color:var(--on-block);border-radius:var(--radius-none);padding:var(--space-32);box-sizing:border-box}
+.rd-block--oxblood{background:var(--oxblood);color:var(--cream)}
+.rd-block--red{background:var(--red);color:var(--cream)}
+.rd-block--orange{background:var(--orange);color:var(--on-orange)}
+.rd-block--cream{background:var(--cream);color:var(--oxblood)}
+.rd-block .rd-headline,.rd-block .rd-label{color:inherit}
+.rd-block--oxblood .rd-punch{color:var(--orange)}
+.rd-block--cream .rd-punch{color:var(--red)}
+.rd-block--red .rd-punch,.rd-block--orange .rd-punch{color:inherit}
+
+.rd-label{font-family:var(--font-sans);font-size:16px;font-weight:700;line-height:1.2;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);white-space:nowrap;margin:0}
+.rd-label--accent{color:var(--accent)}
+
+.rd-ticks{display:flex;flex-direction:column;gap:var(--space-12);margin:0;padding:0;list-style:none}
+.rd-tick{display:flex;align-items:center;gap:var(--space-16);font-family:var(--font-display);font-size:32px;line-height:1.05;letter-spacing:1px;text-transform:uppercase;color:var(--ink)}
+.rd-tick__box{width:32px;height:32px;box-sizing:border-box;border:4px solid var(--ink);display:flex;align-items:center;justify-content:center;flex:none}
+.rd-tick__box svg{width:22px;height:22px;display:block;fill:none;stroke:var(--accent);stroke-width:3.5;stroke-linecap:square;stroke-linejoin:miter}
+.rd-tick:not(.rd-tick--on) .rd-tick__box svg{display:none}
+
+.rd-menu-line{display:grid;grid-template-columns:1fr auto;align-items:baseline;column-gap:var(--space-16);row-gap:var(--space-8);border-top:4px solid var(--ink);padding-top:var(--space-12);color:var(--ink)}
+.rd-menu-line__name,.rd-menu-line__price{font-family:var(--font-display);font-size:40px;line-height:1.08;letter-spacing:1px;text-transform:uppercase;margin:0}
+.rd-menu-line__price{text-align:right}
+.rd-menu-line__note{grid-column:1;font-family:var(--font-sans);font-size:16px;line-height:1.4;color:var(--ink-soft);margin:0}

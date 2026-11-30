@@ -1,0 +1,18 @@
+<!-- @dsCard height=320 -->
+<meta charset="utf-8"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400..700&display=swap" rel="stylesheet">
+<style>html,body{margin:0;background:var(--surface)}svg{display:block;width:960px;height:320px}.slab{fill:var(--red)}.sun{fill:var(--orange)}.chip{fill:var(--ink)}.ring{fill:none;stroke:var(--surface);stroke-width:16}.name{font-family:var(--font-display);font-size:120px;fill:var(--ink);letter-spacing:1px}.tag{font-family:var(--font-sans);font-size:14px;fill:var(--ink-soft)}</style>
+<svg viewBox="0 0 960 320" role="img" aria-label="ROLL’D design system cover">
+<!--
+blocks: red 240x320 (space-48 x5, space-64 x5), orange 192x192 (space-48 x4), ink 96x80 (space-48 x2, space-16 x5); ink flips cream/oxblood with the theme so it never vanishes on the ground
+arrangement: one tall red slab with two satellites bleeding off the top, right and bottom edges, a 48px gap between them
+pattern: concentric rings cut out of the slab in the ground color, clipped by the slab edges. Picked because the O is a roll seen end-on, the brand's one motif; three rings at a 16px stroke
+steps and radii: space-16, space-48, space-64; radius-none (square corners)
+-->
+<defs><clipPath id="slab"><rect x="528" y="0" width="240" height="320"/></clipPath></defs>
+<rect class="slab" x="528" y="0" width="240" height="320"/>
+<g clip-path="url(#slab)"><circle class="ring" cx="648" cy="224" r="40"/><circle class="ring" cx="648" cy="224" r="88"/><circle class="ring" cx="648" cy="224" r="136"/></g>
+<rect class="sun" x="768" y="0" width="192" height="192"/>
+<rect class="chip" x="768" y="240" width="96" height="80"/>
+<text class="name" x="40" y="226">ROLL’D</text>
+<text class="tag" x="40" y="264">Your fave food just got Roll’d.</text>
+</svg>
